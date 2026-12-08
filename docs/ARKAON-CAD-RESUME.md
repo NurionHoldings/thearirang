@@ -1,6 +1,6 @@
 # ARKAON CAD 작업 재개 원장
 기준일: 2026-12-08
-상태: HOLD_LOCAL_AI_FIRST / DEPLOYED / UPLOAD_PENDING_ADMIN_AUTH
+상태: HOLD_LOCAL_AI_FIRST / DEPLOY_DONE_REPORTED / ADMIN_AUTH_UPLOAD_PENDING
 대상: NurionHoldings/thearirang, feat/arkaon-cad-facility-integration, PR #9 → main `cf7d37b` (포함 `b8e3e30`)
 
 ## 최우선 운영자 결정 (2026-12-08)
@@ -32,3 +32,6 @@
 
 ## 후속 공정 (로컬 AI 구축 이후까지 HOLD)
 업체별 비공개 원본 및 개정본, PDF/이미지 배경 편집, DXF 지원 엔티티, DWG 변환 검증, 사진 배치, 공종별 중첩/정합, 시설물 ID, 시공/견적/점검/유지보수, 송출 감사, AI 대리 등록. 더아리랑 첫 실증 후 공통 엔진 분리.
+
+## 2026-12-08 최종 인계 (최신 상태, 이전 차단 기록보다 우선)
+운영자 전달 실행 보고: Netlify 크레딧 복구 및 운영 배포 완료. 배포 ID 6b1769fcb67cbf103c02b902, 게시 cf7d37b, 운영 https://xn--9m1bk4fg1bgyv.com. 익명 session 200, page/PDF 401, grant 403. 독립 재검증 미실시. 등록 세트 %TEMP%\arirang-private-drawings 준비 보고됨. 관리자 Identity 인증 부재로 실제 등록 및 층별 편집·저장·A3/PDF 실증 미실시. 다음 CAD 재개 시 배포 상태 확인 후 관리자 브라우저 직접 로그인, 비공개 등록 및 실증부터 진행. 비밀번호 공유 금지. 운영자 결정에 따라 현재 CAD 공정 종료(미완료 항목 보존), 로컬 AI 구축으로 전환. 추가 CAD 개발 및 실행은 재개 지시까지 HOLD.
